@@ -5,7 +5,7 @@ Personal Arch Linux + XFCE dotfiles, managed with GNU Stow.
 ## Fresh install usage
 
 ```bash
-git clone https://github.com/<your-username>/barchy.git ~/barchy
+git clone https://github.com/bus-mayank/barchy.git ~/barchy
 cd ~/barchy
 ./install.sh
 ```
